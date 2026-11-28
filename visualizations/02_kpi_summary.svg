@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" width="1160" height="460" style="font-family:Segoe UI,Roboto,Arial,sans-serif;background:#ffffff">
+<rect x="0" y="0" width="1160" height="64" fill="#0f172a"/>
+<text x="26" y="29" fill="#ffffff" font-size="19" font-weight="700">Executive Performance Comparison: Initial_Algorithm.txt vs. Optimal Algorithm</text>
+<text x="26" y="49" fill="#94a3b8" font-size="12.5">301 operational days (2025-07-04 to 2026-04-30) | 19 pharmacies | 66 products | Exact DB replay</text>
+<rect x="26" y="86" width="262" height="346" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="42" y="112" fill="#0f172a" font-size="14" font-weight="700">Out-of-Stock Episodes</text>
+<text x="42" y="129" fill="#64748b" font-size="11">store × product × days</text>
+<rect x="42" y="140" width="84" height="26" rx="13" fill="#059669"/>
+<text x="84" y="157" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle">-97.1%</text>
+<rect x="68" y="207.0" width="66" height="175.0" rx="6" fill="#94a3b8"/>
+<text x="101" y="200.0" fill="#475569" font-size="12" font-weight="700" text-anchor="middle">70,994</text>
+<text x="101" y="400" fill="#475569" font-size="11.5" font-weight="600" text-anchor="middle">Baseline</text>
+<rect x="178" y="376.0" width="66" height="6.0" rx="6" fill="#059669"/>
+<text x="211" y="369.0" fill="#059669" font-size="12.5" font-weight="800" text-anchor="middle">2,073</text>
+<text x="211" y="400" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Optimal</text>
+<line x1="44" y1="382" x2="270" y2="382" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="308" y="86" width="262" height="346" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="324" y="112" fill="#0f172a" font-size="14" font-weight="700">Traveled Kilometers (OSRM)</text>
+<text x="324" y="129" fill="#64748b" font-size="11">real-world road distance</text>
+<rect x="324" y="140" width="84" height="26" rx="13" fill="#2563eb"/>
+<text x="366" y="157" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle">-76.5%</text>
+<rect x="350" y="207.0" width="66" height="175.0" rx="6" fill="#94a3b8"/>
+<text x="383" y="200.0" fill="#475569" font-size="12" font-weight="700" text-anchor="middle">984,195 km</text>
+<text x="383" y="400" fill="#475569" font-size="11.5" font-weight="600" text-anchor="middle">Baseline</text>
+<rect x="460" y="340.9" width="66" height="41.1" rx="6" fill="#2563eb"/>
+<text x="493" y="333.9" fill="#2563eb" font-size="12.5" font-weight="800" text-anchor="middle">230,957 km</text>
+<text x="493" y="400" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Optimal</text>
+<line x1="326" y1="382" x2="552" y2="382" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="590" y="86" width="262" height="346" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="606" y="112" fill="#0f172a" font-size="14" font-weight="700">Expired Products (Casări)</text>
+<text x="606" y="129" fill="#64748b" font-size="11">depot + pharmacy units</text>
+<rect x="606" y="140" width="84" height="26" rx="13" fill="#7c3aed"/>
+<text x="648" y="157" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle">-91.8%</text>
+<rect x="632" y="207.0" width="66" height="175.0" rx="6" fill="#94a3b8"/>
+<text x="665" y="200.0" fill="#475569" font-size="12" font-weight="700" text-anchor="middle">10,584 u</text>
+<text x="665" y="400" fill="#475569" font-size="11.5" font-weight="600" text-anchor="middle">Baseline</text>
+<rect x="742" y="367.6" width="66" height="14.4" rx="6" fill="#7c3aed"/>
+<text x="775" y="360.6" fill="#7c3aed" font-size="12.5" font-weight="800" text-anchor="middle">872 u</text>
+<text x="775" y="400" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Optimal</text>
+<line x1="608" y1="382" x2="834" y2="382" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="872" y="86" width="262" height="346" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="888" y="112" fill="#0f172a" font-size="14" font-weight="700">Delivery Trips (Curse)</text>
+<text x="888" y="129" fill="#64748b" font-size="11">total trucks dispatched</text>
+<rect x="888" y="140" width="84" height="26" rx="13" fill="#d97706"/>
+<text x="930" y="157" fill="#ffffff" font-size="13.5" font-weight="800" text-anchor="middle">-80.0%</text>
+<rect x="914" y="207.0" width="66" height="175.0" rx="6" fill="#94a3b8"/>
+<text x="947" y="200.0" fill="#475569" font-size="12" font-weight="700" text-anchor="middle">1,900</text>
+<text x="947" y="400" fill="#475569" font-size="11.5" font-weight="600" text-anchor="middle">Baseline</text>
+<rect x="1024" y="347.0" width="66" height="35.0" rx="6" fill="#d97706"/>
+<text x="1057" y="340.0" fill="#d97706" font-size="12.5" font-weight="800" text-anchor="middle">380</text>
+<text x="1057" y="400" fill="#0f172a" font-size="11.5" font-weight="700" text-anchor="middle">Optimal</text>
+<line x1="890" y1="382" x2="1116" y2="382" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="26" y="448" fill="#64748b" font-size="11">DB distante km: 921,800 → 223,829 km (-75.7%) | Provincial truck utilization: 14.2% → 86.7% | Store capacity strictly ≤ 100%, Truck load strictly ≤ 1,200 units.</text>
+</svg>
